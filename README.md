@@ -37,7 +37,9 @@ EventHive is an event and ticket booking platform database designed using Postgr
 - `updated_at` – Last update timestamp. `(auto-updated via trigger)`
 
 Users -> Events `(One-to-Many)` One organizer can create multiple events. Each event belongs to one organizer.
+
 Users -> Bookings `(One-to-Many)` One user can make multiple bookings. Each booking belongs to one user.
+
 Events -> Bookings `(One-to-Many)` One event can receive multiple bookings. Each booking belongs to one event.
 
 Users and Events have a Many-to-Many relationship through the Bookings table. A user can attend multiple events, and an event can have multiple attendees.
